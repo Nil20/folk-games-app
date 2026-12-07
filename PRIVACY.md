@@ -10,8 +10,8 @@ It never asks for your age, email, location, contacts or photos. Playing online 
 **What stays on your phone:** your progress and settings, and the nickname you give the game, are saved only on your device. If you
 choose to copy a backup code, that code stays with you; we never receive it.
 
-**Tester diary:** the game can keep an optional diary of how your matches went (scores, round times), with no names or personal
-details. It stays on your phone and leaves it only if you choose to copy or share it yourself.
+**Tester diary:** the game can keep an optional diary of how your matches went (scores, round times), your
+phone's model and how smoothly the game ran, with no names or personal details. It stays on your phone and leaves it only if you choose to copy or share it yourself.
 
 **Reporting a bug:** "Report a bug" in Settings opens your own email app with the app version, your phone's model and Android
 version, and the game's last error message (if there was one) filled in. Nothing is sent unless you send that email yourself.
